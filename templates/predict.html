@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ridge Regression</title>
+</head>
+<body>
+    <div class="login">
+        <h1>FWI Prediction</h1>
+
+        <form action="{{url_for('predict_datapoint')}}" method="POST">
+            <input type="text" name="Temperature" placeholder="Temperature" required>
+
+            <input type="text" name="RH" placeholder="RH" required>
+
+            <input type="text" name="Ws" placeholder="Ws" required>
+
+            <input type="text" name="Rain" placeholder="Rain" required>
+
+            <input type="text" name="FFMS" placeholder="FFMS" required>
+
+            <input type="text" name="DMC" placeholder="DMC" required>
+
+            <input type="text" name="ISI" placeholder="ISI" required>
+
+            <input type="text" name="Classes" placeholder="Classes" required>
+
+            <input type="text" name="Region" placeholder="Region" required>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        <h2>The FWI Prediction is {{result}}</h2>
+    </div>
+
+
+</body>
+</html>
